@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Habit Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <header>
+    <h1>Start small, think big</h1>
+  </header>
+
+  <main>
+    <!-- Habits Tab -->
+    <section id="habits-tab" class="tab active">
+      <div class="input-wrapper">
+        <input type="text" id="newHabit" placeholder="Add a habit">
+        <button id="addHabitBtn">+</button>
+      </div>
+      <div id="habits"></div>
+    </section>
+
+    <!-- Calendar Tab -->
+    <section id="calendar-tab" class="tab">
+      <div id="calendar"></div>
+    </section>
+
+    <!-- Vision Tab -->
+    <section id="vision-tab" class="tab">
+      <textarea id="visionText" placeholder="Your goals..."></textarea>
+      <button id="saveVision">Save Goals</button>
+    </section>
+
+    <!-- Stats Tab -->
+    <section id="stats-tab" class="tab">
+      <div id="stats"></div>
+    </section>
+
+    <!-- Settings Tab -->
+    <section id="settings-tab" class="tab">
+      <button id="toggle-theme">Toggle Dark Mode</button>
+    </section>
+  </main>
+
+  <!-- Bottom Tab Bar -->
+  <nav class="bottom-nav">
+    <button data-tab="habits">Habits</button>
+    <button data-tab="calendar">Calendar</button>
+    <button data-tab="vision">Vision</button>
+    <button data-tab="stats">Stats</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+
+  <audio id="celebrate-sound" src="sounds/celebration.mp3" preload="auto"></audio>
+  <script src="app.js"></script>
+</body>
+</html>
